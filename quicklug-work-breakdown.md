@@ -4,13 +4,13 @@ Derived from `USER_STORY_FOR_LOGISTICS_PLATFORM.pdf`.
 
 ## Stack
 
-| Layer | Tech |
-|---|---|
-| Mobile app (Customers + Drivers) | React Native + Expo |
-| Web dashboard (Admin) | Next.js |
-| Backend API | NestJS |
-| Database | PostgreSQL + Prisma |
-| Auth | JWT (access + refresh tokens) |
+| Layer                            | Tech                          |
+| -------------------------------- | ----------------------------- |
+| Mobile app (Customers + Drivers) | React Native + Expo           |
+| Web dashboard (Admin)            | Next.js                       |
+| Backend API                      | NestJS                        |
+| Database                         | PostgreSQL + Prisma           |
+| Auth                             | JWT (access + refresh tokens) |
 
 ## Conventions
 

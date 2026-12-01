@@ -30,14 +30,10 @@ export class HttpExceptionFilter implements ExceptionFilter {
     }
 
     const body =
-      exception instanceof HttpException
-        ? exception.getResponse()
-        : null;
+      exception instanceof HttpException ? exception.getResponse() : null;
 
     const message =
-      typeof body === 'object' &&
-      body !== null &&
-      'message' in body
+      typeof body === 'object' && body !== null && 'message' in body
         ? body.message
         : exception instanceof HttpException
           ? exception.message
