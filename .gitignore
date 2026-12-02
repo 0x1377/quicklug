@@ -1,10 +1,13 @@
+# Dependencies
 node_modules/
 .pnpm-store/
 
+# Environment variables
 .env
 .env.*
 !.env.example
 
+# Build outputs
 dist/
 build/
 .next/
@@ -13,3 +16,17 @@ coverage/
 
 *.log
 .DS_Store
+
+# App-specific environment files
+apps/*/.env
+apps/*/.env.*
+!apps/*/.env.example
+
+# Generated Prisma agent skills
+apps/api/.agents/
+apps/api/.claude/
+apps/api/.cursor/
+apps/api/.devin/
+
+# Editor backup files
+*.save

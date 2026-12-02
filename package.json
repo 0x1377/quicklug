@@ -11,7 +11,12 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "typecheck": "turbo typecheck",
-    "prepare": "husky"
+    "prepare": "husky",
+    "db:up": "docker compose up -d postgres",
+    "db:down": "docker compose down",
+    "db:logs": "docker compose logs -f postgres",
+    "db:restart": "docker compose restart postgres",
+    "db:status": "docker compose ps"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
