@@ -81,6 +81,17 @@ export default defineConfig(
     },
   },
 
+  {
+    files: ["*.cjs", "**/*.cjs"],
+    languageOptions: {
+      globals: {
+        module: "readonly",
+        require: "readonly",
+        exports: "readonly",
+      },
+    },
+  },
+
   // Prettier must come last
   prettier,
 );

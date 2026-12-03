@@ -16,7 +16,9 @@
     "db:down": "docker compose down",
     "db:logs": "docker compose logs -f postgres",
     "db:restart": "docker compose restart postgres",
-    "db:status": "docker compose ps"
+    "db:status": "docker compose ps",
+    "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm build",
+    "test": "turbo test"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",

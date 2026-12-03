@@ -30,3 +30,9 @@ apps/api/.devin/
 
 # Editor backup files
 *.save
+
+# Turborepo
+.turbo/
+
+# TypeScript build cache
+*.tsbuildinfo
